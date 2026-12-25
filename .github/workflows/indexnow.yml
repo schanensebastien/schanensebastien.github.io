@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "*.html"
+      - "*/index.html"
       - "sitemap.xml"
       - "scripts/indexnow-submit.js"
       - "scripts/indexnow.json"
@@ -29,12 +30,12 @@ jobs:
       - name: Check out
         uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "24"
 
       - name: Wait for GitHub Pages
         run: sleep 45

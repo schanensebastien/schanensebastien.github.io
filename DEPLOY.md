@@ -64,7 +64,19 @@ rm js/_site-entry.js
 
 `js/contact.js` → `js/contact.min.js` and `css/docscan.css` → `css/docscan.min.css`
 are built the same way. `js/estimator.js` and `css/estimator.css` are served
-unminified and only on `kostenschaetzer.html`.
+unminified and only on `kostenschaetzer.html`; `js/roi.js` likewise, only on
+`dokumente-archiv-wuerzburg.html`.
+
+Pages reference the shared files with a version suffix such as
+`css/docscan.min.css?v=20261225`. After a rebuild, raise that date in every
+HTML file so returning visitors do not keep a cached copy:
+
+```bash
+sed -i 's/?v=20261225/?v=YYYYMMDD/g' *.html */index.html
+```
+
+Pages in a subfolder (for example `externe-verwaltung-wuerzburg/index.html`)
+use root-relative links (`/css/...`, `/js/...`) so they work at any depth.
 
 ## Connect the contact form to the backend
 

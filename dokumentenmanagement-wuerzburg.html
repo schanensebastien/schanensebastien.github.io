@@ -13,7 +13,7 @@
     <meta property="og:image" content="https://schanensebastien.com/images/linkedin-preview.jpg">
     <meta property="og:url" content="https://schanensebastien.com/dokumentenmanagement-wuerzburg.html">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Sébastien Schanen · Dokumentenservice">
+    <meta property="og:site_name" content="Sébastien Schanen – Dokumente. Daten. Software &amp; KI">
     <meta property="og:locale" content="de_DE">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Dokumentenmanagement Würzburg · OCR &amp; digitale Ablage">
@@ -22,11 +22,22 @@
     <title>Dokumentenmanagement Würzburg · OCR &amp; digitale Ablage</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-    <link rel="stylesheet" href="css/docscan.min.css">
+    <link rel="stylesheet" href="css/docscan.min.css?v=20261225">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://schanensebastien.com/dokumentenmanagement-wuerzburg.html#faq",
+          "mainEntity": [
+            {"@type": "Question", "name": "Brauchen wir ein neues Dokumentenmanagementsystem?", "acceptedAnswer": {"@type": "Answer", "text": "Nicht zwingend. Für viele regionale Betriebe kann eine konsequent strukturierte vorhandene Ablage ausreichen. Ob zusätzliche Software sinnvoll ist, hängt von Zugriffen, Suche, Versionierung, Freigaben und Aufbewahrungsanforderungen ab."}},
+            {"@type": "Question", "name": "Können vorhandene PDF-Dateien nachträglich durchsuchbar werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, viele Bild-PDFs können nachträglich per OCR eine Textebene erhalten. Die Erkennungsqualität hängt unter anderem von Scanqualität, Sprache, Schriftbild und Zustand der Vorlage ab."}},
+            {"@type": "Question", "name": "Kann die Ablage auf unserem lokalen Server bleiben?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Wenn Ihr vorhandener Server geeignet ist, kann die Struktur dort umgesetzt werden. Wichtig sind geregelte Zugriffe, ein belastbares Backup und eine nachvollziehbare Übergabe."}},
+            {"@type": "Question", "name": "Was ist mit Datenschutz und Aufbewahrungsfristen?", "acceptedAnswer": {"@type": "Answer", "text": "Technik und Ablage sollten Ihre internen sowie gesetzlichen Anforderungen unterstützen. Welche Fristen und Nachweise für Ihren Betrieb gelten, klären Sie bitte mit Ihrer Rechts- oder Steuerberatung; die technische Struktur wird darauf abgestimmt."}},
+            {"@type": "Question", "name": "Wie verhindern wir, dass wieder Chaos entsteht?", "acceptedAnswer": {"@type": "Answer", "text": "Mit wenigen verbindlichen Regeln, einem klaren Eingang für neue Dokumente und festgelegten Verantwortlichkeiten. Die Lösung muss so einfach sein, dass sie im Alltag tatsächlich genutzt wird."}}
+          ]
+        },
         {
           "@type": "Service",
           "@id": "https://schanensebastien.com/dokumentenmanagement-wuerzburg.html#service",
@@ -34,7 +45,7 @@
           "serviceType": "Dokumentenmanagement und digitale Archivstruktur",
           "description": "Vorhandene Dokumente und Scans werden durch OCR, einheitliche Dateinamen, eine verständliche Ordnerstruktur und abgestimmte Zugriffe auffindbar gemacht.",
           "provider": {"@id": "https://schanensebastien.com/#business"},
-          "areaServed": [{"@type": "City", "name": "Würzburg"}, {"@type": "AdministrativeArea", "name": "Mainfranken"}],
+          "areaServed": [{"@type": "City", "name": "Würzburg"}, {"@type": "AdministrativeArea", "name": "Mainfranken"}, {"@type": "AdministrativeArea", "name": "Unterfranken"}],
           "url": "https://schanensebastien.com/dokumentenmanagement-wuerzburg.html"
         },
         {
@@ -53,27 +64,30 @@
     <a class="skip-link" href="#main">Zum Inhalt springen</a>
     <header class="topbar">
         <div class="wrap">
-            <div class="brand"><a href="index.html">Sébastien Schanen</a><small>Dokumente · Daten · KI</small></div>
+            <div class="brand">
+                <a href="/">Sébastien Schanen</a>
+                <small>Dokumente. Daten. Software &amp; KI</small>
+            </div>
             <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="primary-nav">Menü</button>
             <nav class="nav" id="primary-nav" aria-label="Hauptnavigation">
-                <a href="index.html">Start</a>
-                <a href="dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a>
-                <a href="inventar-schadenlisten.html">Inventar &amp; Schadenlisten</a>
-                <a href="private-dokumenten-ki.html">Software &amp; KI</a>
-                <a href="portfolio.html">Über mich</a>
-                <a href="testordner.html" class="nav-cta-secondary nav-mobile-only">Testordner</a>
-                <a href="kostenschaetzer.html" class="nav-cta" data-estimator-cta="navigation">Kostenschätzer</a>
+                <a href="/">Startseite</a>
+                <a href="/externe-verwaltung-wuerzburg/">Verwaltung &amp; Organisation</a>
+                <a href="/dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a>
+                <a href="/inventar-schadenlisten.html">Daten &amp; Inventar</a>
+                <a href="/private-dokumenten-ki.html">Software &amp; KI</a>
+                <a href="/portfolio.html">Über mich</a>
+                <a href="/#kontakt" class="nav-cta" data-track="nav-kontakt">Kontakt</a>
             </nav>
         </div>
     </header>
 
     <main id="main">
-        <div class="wrap breadcrumb"><nav aria-label="Brotkrümelnavigation"><ol><li><a href="index.html">Start</a></li><li><a href="dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a></li><li><span aria-current="page">Dokumentenmanagement Würzburg</span></li></ol></nav></div>
+        <div class="wrap breadcrumb"><nav aria-label="Brotkrümelnavigation"><ol><li><a href="/">Start</a></li><li><a href="dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a></li><li><span aria-current="page">Dokumentenmanagement Würzburg</span></li></ol></nav></div>
 
         <section class="dms-hero">
             <div class="wrap dms-hero-grid">
                 <div>
-                    <p class="kicker">Dokumentenmanagement · Würzburg &amp; Mainfranken</p>
+                    <p class="kicker">Dokumentenmanagement · Würzburg, Mainfranken &amp; Unterfranken</p>
                     <h1>Digital ist nicht automatisch auffindbar.</h1>
                     <p class="lead">Ich ordne bestehende Scans und Dateien, mache Dokumentinhalte per OCR durchsuchbar und entwickle mit Ihnen eine Ablage, die auf Netzlaufwerk, lokalem Server oder Nextcloud verständlich funktioniert.</p>
                     <div class="cta-row"><a class="btn btn-primary" href="kostenschaetzer.html" data-estimator-cta="service_hero">Projektkosten einschätzen</a><a class="btn btn-ghost" href="testordner.html" data-track="dms-testordner">Ablage am Testordner prüfen</a></div>
@@ -194,14 +208,14 @@
     <footer class="site-footer">
         <div class="wrap">
             <div class="footer-grid">
-                <div class="footer-brand"><strong>Sébastien Schanen</strong><p>Nicht nur gescannt, sondern auffindbar. Dokumente, Daten und private KI für Würzburg &amp; Mainfranken.</p></div>
-                <div class="footer-col"><strong>Leistungen</strong><a href="dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a><a href="inventar-schadenlisten.html">Inventar &amp; Schadenlisten</a><a href="private-dokumenten-ki.html">Software &amp; KI</a><a href="digitalisierung-handwerk-wuerzburg.html">Für Handwerk</a></div>
-                <div class="footer-col"><strong>Kontakt</strong><a href="testordner.html">Kostenloser Testordner</a><a href="kostenschaetzer.html" data-estimator-cta="footer">Kostenschätzer</a><a href="index.html#kontakt">Kontakt</a><a href="tel:+4917657748528">0176&nbsp;577&nbsp;48&nbsp;528</a><a href="mailto:schanen.sebastien@outlook.de">E-Mail schreiben</a></div>
-                <div class="footer-col"><strong>Mehr</strong><a href="portfolio.html">Über mich</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><button type="button" class="consent-reopen" data-cookie-settings>Cookie-Einstellungen</button><div class="footer-social" aria-label="Social Media"><a href="https://de.linkedin.com/in/schanensebastien" target="_blank" rel="noopener" data-track="social-linkedin">LinkedIn</a><a href="https://www.instagram.com/schanensebastien/" target="_blank" rel="noopener" data-track="social-instagram">Instagram</a><a href="https://www.facebook.com/schanensebastien/" target="_blank" rel="noopener" data-track="social-facebook">Facebook</a><a href="https://medium.com/@schanensebastien" target="_blank" rel="noopener" data-track="social-medium">Medium</a></div></div>
+                <div class="footer-brand"><strong>Sébastien Schanen</strong><p>Dokumente. Daten. Software &amp; KI.<br>Verwaltung, Digitalisierung und Technologie für Unternehmen in Würzburg, Mainfranken und Unterfranken.</p></div>
+                <div class="footer-col"><strong>Leistungen</strong><a href="/externe-verwaltung-wuerzburg/">Verwaltung &amp; Organisation</a><a href="/dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a><a href="/inventar-schadenlisten.html">Daten &amp; Inventar</a><a href="/private-dokumenten-ki.html">Software &amp; KI</a><a href="/digitalisierung-handwerk-wuerzburg.html">Für Handwerk &amp; Bau</a></div>
+                <div class="footer-col"><strong>Kontakt</strong><a href="/#kontakt">Zusammenarbeit besprechen</a><a href="/testordner.html">Kostenloser Testordner</a><a href="/kostenschaetzer.html" data-estimator-cta="footer">Kostenschätzer</a><a href="tel:+4917657748528">0176&nbsp;577&nbsp;48&nbsp;528</a><a href="mailto:schanen.sebastien@outlook.de">E-Mail schreiben</a></div>
+                <div class="footer-col"><strong>Mehr</strong><a href="/portfolio.html">Über mich</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><button type="button" class="consent-reopen" data-cookie-settings>Cookie-Einstellungen</button><div class="footer-social" role="group" aria-label="Social Media"><a href="https://de.linkedin.com/in/schanensebastien" target="_blank" rel="noopener" data-track="social-linkedin">LinkedIn</a><a href="https://www.instagram.com/schanensebastien/" target="_blank" rel="noopener" data-track="social-instagram">Instagram</a><a href="https://www.facebook.com/schanensebastien/" target="_blank" rel="noopener" data-track="social-facebook">Facebook</a><a href="https://medium.com/@schanensebastien" target="_blank" rel="noopener" data-track="social-medium">Medium</a></div></div>
             </div>
-            <div class="footer-bottom"><span>&copy; <span data-year>2026</span> Sébastien Schanen</span><span>Würzburg · Mainfranken · persönlich vor Ort</span></div>
+            <div class="footer-bottom"><span>&copy; <span data-year>2026</span> Sébastien Schanen · Röntgenring 6, 97070 Würzburg</span><span>Würzburg · Mainfranken · Unterfranken</span></div>
         </div>
     </footer>
-    <script src="js/site.min.js" defer></script>
+    <script src="js/site.min.js?v=20261225" defer></script>
 </body>
 </html>

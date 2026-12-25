@@ -52,10 +52,12 @@ function parseArgs(argv) {
 
 function canonicalFromFile(file) {
     const rel = file.replace(/\\/g, "/").replace(/^\.\//, "");
-    if (rel.indexOf("/") !== -1) return null;
     if (!rel.endsWith(".html")) return null;
     if (SKIP.has(rel)) return null;
     if (rel === "index.html") return "https://" + HOST + "/";
+    const sub = /^([a-z0-9-]+)\/index\.html$/.exec(rel);
+    if (sub) return "https://" + HOST + "/" + sub[1] + "/";
+    if (rel.indexOf("/") !== -1) return null;
     return "https://" + HOST + "/" + rel;
 }
 

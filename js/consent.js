@@ -75,7 +75,7 @@ window.DocScanConsent = (function () {
             '<h2>Datenschutz &amp; Tracking</h2>' +
             '<p>Google Analytics/Tag Manager und der Meta Pixel starten jeweils erst nach Ihrer ausdrücklichen ' +
             'Einwilligung. Mehr dazu in der ' +
-            '<a href="datenschutz.html">Datenschutz&shy;erklärung</a>.</p>' +
+            '<a href="/datenschutz.html">Datenschutz&shy;erklärung</a>.</p>' +
             '<div class="consent-detail" hidden>' +
               '<label class="consent-opt">' +
                 '<input type="checkbox" checked disabled>' +

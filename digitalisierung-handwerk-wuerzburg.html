@@ -16,7 +16,7 @@
     <meta property="og:image:alt" content="Werkbank mit Bauplänen, Projektordner, Smartphone und Arbeitsunterlagen.">
     <meta property="og:url" content="https://schanensebastien.com/digitalisierung-handwerk-wuerzburg.html">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Sébastien Schanen · Dokumentenservice">
+    <meta property="og:site_name" content="Sébastien Schanen – Dokumente. Daten. Software &amp; KI">
     <meta property="og:locale" content="de_DE">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Digitalisierung im Handwerk Würzburg · Auftragsakten im Griff">
@@ -25,11 +25,23 @@
     <title>Digitalisierung Handwerk Würzburg · Klare Auftragsakten</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-    <link rel="stylesheet" href="css/docscan.min.css">
+    <link rel="stylesheet" href="css/docscan.min.css?v=20261225">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
+        {
+          "@type": "FAQPage",
+          "@id": "https://schanensebastien.com/digitalisierung-handwerk-wuerzburg.html#faq",
+          "mainEntity": [
+            {"@type": "Question", "name": "Müssen wir unsere gesamte Arbeitsweise ändern?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Zuerst wird geprüft, welche gewohnten Schritte funktionieren. Die digitale Struktur soll gute Abläufe abbilden und nur dort verändern, wo Dokumente verloren gehen, doppelt entstehen oder nicht zugeordnet werden können."}},
+            {"@type": "Question", "name": "Können alte Auftragsordner nachträglich digitalisiert werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Oft ist es sinnvoll, mit häufig benötigten, offenen oder rechtlich relevanten Vorgängen zu starten, statt den gesamten Altbestand ohne Priorität zu bearbeiten."}},
+            {"@type": "Question", "name": "Was passiert mit Baustellenfotos und E-Mails?", "acceptedAnswer": {"@type": "Answer", "text": "Auch digital entstandene Unterlagen können einer Projektakte zugeordnet werden. Wie die Übernahme im Alltag erfolgt, hängt von den genutzten Geräten, Programmen und Verantwortlichkeiten ab."}},
+            {"@type": "Question", "name": "Können Mitarbeiter auf der Baustelle zugreifen?", "acceptedAnswer": {"@type": "Answer", "text": "Wenn mobiler Zugriff erforderlich ist, kann eine passende, abgesicherte Lösung mitgedacht werden. Welche Plattform geeignet ist, hängt von vorhandener Technik, Berechtigungen und Ihren Sicherheitsanforderungen ab."}},
+            {"@type": "Question", "name": "Ist das auch ohne eigene IT-Abteilung sinnvoll?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Gerade Betriebe ohne eigene IT-Abteilung profitieren davon, wenn Wissen nicht nur bei einer Person liegt. Der Umfang kann sehr schlank bleiben und mit einem einzigen typischen Auftragsordner beginnen."}},
+            {"@type": "Question", "name": "Können auch Maschinen, Lager oder ein Schadenbestand dokumentiert werden?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Wenn nach einem Wasserschaden, Brand oder für die Betriebsübersicht ein Inventar strukturiert erfasst werden soll, ist das eine eigene Leistung: Inventar- und Schadenlisten . Der Kostenschätzer deckt diese Arbeit nicht ab."}}
+          ]
+        },
         {
           "@type": "Service",
           "@id": "https://schanensebastien.com/digitalisierung-handwerk-wuerzburg.html#service",
@@ -38,7 +50,7 @@
           "description": "Papier- und Digitalunterlagen aus Büro und Baustelle werden erfasst, einem Auftrag zugeordnet und in einer durchsuchbaren Projektstruktur abgelegt.",
           "provider": {"@id": "https://schanensebastien.com/#business"},
           "audience": {"@type": "BusinessAudience", "audienceType": "Handwerksbetriebe"},
-          "areaServed": [{"@type": "City", "name": "Würzburg"}, {"@type": "AdministrativeArea", "name": "Mainfranken"}],
+          "areaServed": [{"@type": "City", "name": "Würzburg"}, {"@type": "AdministrativeArea", "name": "Mainfranken"}, {"@type": "AdministrativeArea", "name": "Unterfranken"}],
           "url": "https://schanensebastien.com/digitalisierung-handwerk-wuerzburg.html"
         },
         {
@@ -56,22 +68,25 @@
     <a class="skip-link" href="#main">Zum Inhalt springen</a>
     <header class="topbar">
         <div class="wrap">
-            <div class="brand"><a href="index.html">Sébastien Schanen</a><small>Dokumente · Daten · KI</small></div>
+            <div class="brand">
+                <a href="/">Sébastien Schanen</a>
+                <small>Dokumente. Daten. Software &amp; KI</small>
+            </div>
             <button class="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="primary-nav">Menü</button>
             <nav class="nav" id="primary-nav" aria-label="Hauptnavigation">
-                <a href="index.html">Start</a>
-                <a href="dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a>
-                <a href="inventar-schadenlisten.html">Inventar &amp; Schadenlisten</a>
-                <a href="private-dokumenten-ki.html">Software &amp; KI</a>
-                <a href="portfolio.html">Über mich</a>
-                <a href="testordner.html" class="nav-cta-secondary nav-mobile-only">Testordner</a>
-                <a href="kostenschaetzer.html" class="nav-cta" data-estimator-cta="navigation">Kostenschätzer</a>
+                <a href="/">Startseite</a>
+                <a href="/externe-verwaltung-wuerzburg/">Verwaltung &amp; Organisation</a>
+                <a href="/dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a>
+                <a href="/inventar-schadenlisten.html">Daten &amp; Inventar</a>
+                <a href="/private-dokumenten-ki.html">Software &amp; KI</a>
+                <a href="/portfolio.html">Über mich</a>
+                <a href="/#kontakt" class="nav-cta" data-track="nav-kontakt">Kontakt</a>
             </nav>
         </div>
     </header>
 
     <main id="main">
-        <div class="wrap breadcrumb"><nav aria-label="Brotkrümelnavigation"><ol><li><a href="index.html">Start</a></li><li><span aria-current="page">Digitalisierung im Handwerk</span></li></ol></nav></div>
+        <div class="wrap breadcrumb"><nav aria-label="Brotkrümelnavigation"><ol><li><a href="/">Start</a></li><li><span aria-current="page">Digitalisierung im Handwerk</span></li></ol></nav></div>
 
         <section class="craft-hero">
             <div class="wrap craft-stage">
@@ -183,6 +198,17 @@
             </div>
         </section>
 
+        <section>
+            <div class="wrap">
+                <p class="section-label">Mehr als die Ablage</p>
+                <h2>Wenn auch die Büroarbeit liegen bleibt</h2>
+                <div class="content-narrow">
+                    <p>Viele Baubetriebe erledigen Belege, Korrespondenz und Nachweise abends nach der Baustelle. Diese Arbeit kann ich regelmäßig übernehmen: Lieferscheine und Rechnungen zuordnen, Unterlagen für das Steuerbüro vorbereiten, Fristen und Nachunternehmerunterlagen im Blick behalten.</p>
+                    <p><a class="arrow-link" href="/externe-verwaltung-wuerzburg/">Externe Verwaltung für Baubetriebe</a></p>
+                </div>
+            </div>
+        </section>
+
         <section class="cta-band">
             <div class="wrap"><div><h2>Beginnen Sie mit einem echten Auftrag.</h2><p>Ein kostenloser Testordner zeigt, wie Ihre Unterlagen als vollständige, durchsuchbare Projektakte aussehen können.</p></div><div class="cta-band-actions"><a class="btn btn-light" href="testordner.html" data-track="handwerk-cta-testordner">Auftragsordner testen</a><a class="btn btn-ghost" href="kostenschaetzer.html" data-estimator-cta="service_bottom">Projektkosten einschätzen</a></div></div>
         </section>
@@ -191,14 +217,14 @@
     <footer class="site-footer">
         <div class="wrap">
             <div class="footer-grid">
-                <div class="footer-brand"><strong>Sébastien Schanen</strong><p>Nicht nur gescannt, sondern auffindbar. Dokumente, Daten und private KI für Würzburg &amp; Mainfranken.</p></div>
-                <div class="footer-col"><strong>Leistungen</strong><a href="dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a><a href="inventar-schadenlisten.html">Inventar &amp; Schadenlisten</a><a href="private-dokumenten-ki.html">Software &amp; KI</a><a href="digitalisierung-handwerk-wuerzburg.html">Für Handwerk</a></div>
-                <div class="footer-col"><strong>Kontakt</strong><a href="testordner.html">Kostenloser Testordner</a><a href="kostenschaetzer.html" data-estimator-cta="footer">Kostenschätzer</a><a href="index.html#kontakt">Kontakt</a><a href="tel:+4917657748528">0176&nbsp;577&nbsp;48&nbsp;528</a><a href="mailto:schanen.sebastien@outlook.de">E-Mail schreiben</a></div>
-                <div class="footer-col"><strong>Mehr</strong><a href="portfolio.html">Über mich</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><button type="button" class="consent-reopen" data-cookie-settings>Cookie-Einstellungen</button><div class="footer-social" aria-label="Social Media"><a href="https://de.linkedin.com/in/schanensebastien" target="_blank" rel="noopener" data-track="social-linkedin">LinkedIn</a><a href="https://www.instagram.com/schanensebastien/" target="_blank" rel="noopener" data-track="social-instagram">Instagram</a><a href="https://www.facebook.com/schanensebastien/" target="_blank" rel="noopener" data-track="social-facebook">Facebook</a><a href="https://medium.com/@schanensebastien" target="_blank" rel="noopener" data-track="social-medium">Medium</a></div></div>
+                <div class="footer-brand"><strong>Sébastien Schanen</strong><p>Dokumente. Daten. Software &amp; KI.<br>Verwaltung, Digitalisierung und Technologie für Unternehmen in Würzburg, Mainfranken und Unterfranken.</p></div>
+                <div class="footer-col"><strong>Leistungen</strong><a href="/externe-verwaltung-wuerzburg/">Verwaltung &amp; Organisation</a><a href="/dokumente-archiv-wuerzburg.html">Dokumente &amp; Archiv</a><a href="/inventar-schadenlisten.html">Daten &amp; Inventar</a><a href="/private-dokumenten-ki.html">Software &amp; KI</a><a href="/digitalisierung-handwerk-wuerzburg.html">Für Handwerk &amp; Bau</a></div>
+                <div class="footer-col"><strong>Kontakt</strong><a href="/#kontakt">Zusammenarbeit besprechen</a><a href="/testordner.html">Kostenloser Testordner</a><a href="/kostenschaetzer.html" data-estimator-cta="footer">Kostenschätzer</a><a href="tel:+4917657748528">0176&nbsp;577&nbsp;48&nbsp;528</a><a href="mailto:schanen.sebastien@outlook.de">E-Mail schreiben</a></div>
+                <div class="footer-col"><strong>Mehr</strong><a href="/portfolio.html">Über mich</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><button type="button" class="consent-reopen" data-cookie-settings>Cookie-Einstellungen</button><div class="footer-social" role="group" aria-label="Social Media"><a href="https://de.linkedin.com/in/schanensebastien" target="_blank" rel="noopener" data-track="social-linkedin">LinkedIn</a><a href="https://www.instagram.com/schanensebastien/" target="_blank" rel="noopener" data-track="social-instagram">Instagram</a><a href="https://www.facebook.com/schanensebastien/" target="_blank" rel="noopener" data-track="social-facebook">Facebook</a><a href="https://medium.com/@schanensebastien" target="_blank" rel="noopener" data-track="social-medium">Medium</a></div></div>
             </div>
-            <div class="footer-bottom"><span>&copy; <span data-year>2026</span> Sébastien Schanen</span><span>Würzburg · Mainfranken · persönlich vor Ort</span></div>
+            <div class="footer-bottom"><span>&copy; <span data-year>2026</span> Sébastien Schanen · Röntgenring 6, 97070 Würzburg</span><span>Würzburg · Mainfranken · Unterfranken</span></div>
         </div>
     </footer>
-    <script src="js/site.min.js" defer></script>
+    <script src="js/site.min.js?v=20261225" defer></script>
 </body>
 </html>

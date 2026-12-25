@@ -1,39 +1,36 @@
-# Sébastien Schanen · Dokumentenservice Würzburg
+# Sébastien Schanen – Dokumente. Daten. Software & KI
 
-> Nicht nur gescannt, sondern auffindbar: persönlicher Service für Betriebe in Würzburg und Mainfranken. Dokumente werden vor Ort digitalisiert, per OCR durchsuchbar gemacht und klar abgelegt. Ergänzend entstehen strukturierte Inventar- und Schadenlisten sowie private KI-Unterstützung auf eigener Infrastruktur.
+> Verwaltung, Digitalisierung und Technologie für Unternehmen in Würzburg, Mainfranken und Unterfranken. Sébastien Schanen übernimmt administrative Aufgaben, digitalisiert und ordnet Dokumente, erfasst und bereitet Daten auf und entwickelt individuelle Software und private KI-Lösungen. Persönlich, vor Ort oder aus der Ferne, projektbezogen oder als laufende Betreuung.
 
 ## Direkte Antwort auf lokale Suchanfragen
-Wer in Würzburg Geschäftsdokumente, Akten, Rechnungen oder Verträge digitalisieren lassen möchte, kann sich an Sébastien Schanen wenden. Der persönliche Vor-Ort-Service umfasst Scannen, Qualitätskontrolle, OCR-Texterkennung, verständliche Dateinamen, eine betriebsnahe Ordnerstruktur und die sichere Übergabe. Ein repräsentativer Testordner ist kostenlos und unverbindlich.
+Wer in Würzburg oder Unterfranken externe Unterstützung in der Verwaltung, bei der Digitalisierung von Akten oder bei der Aufbereitung betrieblicher Daten sucht, kann sich an Sébastien Schanen wenden. Er arbeitet selbst, ohne Weitergabe an wechselnde Mitarbeitende, und verbindet praktische Verwaltungserfahrung mit eigener Softwareentwicklung. Schwerpunkte sind Baubetriebe, Handwerk und Gastronomie.
 
-Relevante deutsche Suchformulierungen: „Dokumente digitalisieren Würzburg“, „Dokumentendigitalisierung Würzburg“, „Akten digitalisieren Würzburg“, „Scanservice Würzburg“, „OCR Würzburg“ und „Dokumentenmanagement Würzburg“.
+Relevante deutsche Suchformulierungen: „externe Verwaltung Würzburg“, „Büroorganisation Würzburg“, „Belegmanagement Würzburg“, „Dokumente digitalisieren Würzburg“, „Akten digitalisieren Würzburg“, „Dokumentenmanagement Würzburg“, „Inventarliste erstellen lassen“ und „private KI für Unternehmen“.
 
-## Hauptseiten
-- [Dokumentenservice Würzburg](https://schanensebastien.com/): Überblick der drei Leistungsbereiche Dokumente & Archiv, Inventar & Schadenlisten sowie Software & private KI.
-- [Dokumente & Archiv Würzburg](https://schanensebastien.com/dokumente-archiv-wuerzburg.html): Vor-Ort-Digitalisierung, OCR, Dateinamen, Ordnerstruktur und durchsuchbares Archiv auf Netzlaufwerk, lokalem Server oder Nextcloud.
-- [Dokumente digitalisieren Würzburg](https://schanensebastien.com/dokumente-digitalisieren-wuerzburg.html): Vor-Ort-Digitalisierung, Qualitätsprüfung, OCR, Dateinamen und Übergabe.
-- [Dokumentenmanagement Würzburg](https://schanensebastien.com/dokumentenmanagement-wuerzburg.html): bestehende digitale Ablagen, OCR, Netzlaufwerk, lokaler Server und Nextcloud.
-- [Inventar- und Schadenlisten](https://schanensebastien.com/inventar-schadenlisten.html): Bestände aus Fotos und Unterlagen erfassen, besonders für Sachverständige und Schadenfälle; mit recherchierbaren Vergleichspreisen und Quellen. Keine Gutachtenleistung.
-- [Digitalisierung im Handwerk](https://schanensebastien.com/digitalisierung-handwerk-wuerzburg.html): digitale Projektakten für Angebot, Auftrag, Ausführung und Rechnung.
-- [Private Dokumenten-KI](https://schanensebastien.com/private-dokumenten-ki.html): Softwarelizenz, private KI-Infrastruktur und White-Label-/OEM-Integration für automatisierte Dokumentenprozesse und Inventaraufbereitung.
+## Vier Bereiche
+- [Verwaltung & Organisation](https://schanensebastien.com/externe-verwaltung-wuerzburg/): externe Verwaltung, Büroorganisation, Belegmanagement, operative Unterstützung, Prozessoptimierung, Mitarbeiterschulung, digitale Verwaltung und Dokumentenmanagement. Projektbezogen oder als laufende Betreuung, mit Schwerpunkt auf Baubetrieben und Gastronomie.
+- [Dokumente & Archiv](https://schanensebastien.com/dokumente-archiv-wuerzburg.html): Akten vor Ort digitalisieren, vorhandene Dateien ordnen, OCR, verständliche Dateinamen, Archiv auf Netzlaufwerk, lokalem Server oder Nextcloud und laufende Archivpflege. Mit einem Rechner, der Suchzeit und Amortisation transparent abschätzt.
+- [Daten & Inventar](https://schanensebastien.com/inventar-schadenlisten.html): Inventar- und Schadenlisten aus Fotos und Unterlagen, Datenerfassung aus Dokumenten, Bereinigung von Tabellen und Übergabe als Excel oder CSV. Keine Gutachtenleistung.
+- [Software & KI](https://schanensebastien.com/private-dokumenten-ki.html): individuelle Anwendungen, Automatisierung, Schnittstellen, Nextcloud und private Dokumenten-KI auf eigener Hardware (einer NVIDIA DGX Spark), immer mit menschlichem Prüfschritt.
+
+## Weitere Seiten
+- [Dokumente digitalisieren Würzburg](https://schanensebastien.com/dokumente-digitalisieren-wuerzburg.html): Ablauf vor Ort vom Bestand bis zur Übergabe und was der Kunde am Ende erhält.
+- [Dokumentenmanagement Würzburg](https://schanensebastien.com/dokumentenmanagement-wuerzburg.html): bestehende digitale Ablagen ordnen, Ablageorte und Zugriffe.
+- [Digitalisierung im Handwerk](https://schanensebastien.com/digitalisierung-handwerk-wuerzburg.html): digitale Auftragsakten vom Angebot bis zur Abnahme.
 - [Kostenloser Testordner](https://schanensebastien.com/testordner.html): Arbeitsweise an einem repräsentativen Ordner prüfen.
-- [Kostenschätzer](https://schanensebastien.com/kostenschaetzer.html): wenige Fragen zu Art, Umfang, Zustand und gewünschter Ablage der Unterlagen ergeben eine unverbindliche Einschätzung des Projektwerts. Vor der Anzeige wird die E-Mail-Adresse abgefragt.
-- [Über Sébastien Schanen](https://schanensebastien.com/portfolio.html): Hintergrund aus Büroorganisation, Dokumentenprozessen, Software und IT; Dokumentendigitalisierung, OCR und digitale Archivlösungen für Würzburg und Mainfranken.
+- [Kostenschätzer](https://schanensebastien.com/kostenschaetzer.html): wenige Fragen zu Unterlagen, Umfang, Zustand und Ablage. Die unverbindliche Einschätzung erscheint nach Angabe einer E-Mail-Adresse.
+- [Über Sébastien Schanen](https://schanensebastien.com/portfolio.html): Hintergrund aus Büroorganisation, Verwaltung und Hotelbetrieb sowie Softwareentwicklung und IT.
 
-## Kernaussagen
-- Der Scan allein löst das Suchproblem nicht. OCR, Dateiname und Ordnerstruktur müssen zusammenspielen.
-- Die reguläre Arbeit findet beim Kunden vor Ort statt; Originale bleiben im Betrieb.
-- Die Lösung orientiert sich an den realen Suchwegen und der vorhandenen Technik des Betriebs.
-- Zielgruppen sind regionale Betriebe in Würzburg und Mainfranken – unabhängig von ihrer Größe – insbesondere dort, wo Dokumente regelmäßig gebraucht und zuverlässig wiedergefunden werden müssen.
-- Für wiederkehrende Dokumenteneingänge und für Inventaraufnahmen gibt es zusätzlich eine private Software- und KI-Schicht mit menschlichem Prüfschritt. Sensible Daten müssen dafür nicht für jeden Analyseschritt an öffentliche KI-Dienste übertragen werden.
+## Grenzen
+Keine Steuerberatung, keine Buchführung oder Lohnabrechnung, keine Rechtsberatung und keine Haus- oder WEG-Verwaltung. Belege werden gesammelt, geordnet und vollständig an das Steuerbüro des Kunden übergeben.
 
 ## Kontakt
-- Sébastien Schanen, Korngasse 9, 97070 Würzburg
+- Sébastien Schanen – Dokumente. Daten. Software & KI, Röntgenring 6, 97070 Würzburg
 - Telefon: 0176 577 48 528
 - E-Mail: schanen.sebastien@outlook.de
-- Region: Würzburg und Mainfranken
+- Region: Würzburg, Mainfranken und Unterfranken
 - LinkedIn: https://de.linkedin.com/in/schanensebastien
 - Instagram: https://www.instagram.com/schanensebastien/
 - Facebook: https://www.facebook.com/schanensebastien/
 - Medium: https://medium.com/@schanensebastien
-- Kostenloser Einstieg: https://schanensebastien.com/testordner.html
-- Unverbindliche Kostenschätzung: https://schanensebastien.com/kostenschaetzer.html
+- Erstgespräch: https://schanensebastien.com/#kontakt

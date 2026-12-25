@@ -18,6 +18,24 @@
         statusEl.className = "form-status" + (kind ? " " + kind : "");
     }
 
+    /* Links like /?anliegen=verwaltung#kontakt preselect the topic. */
+    var TOPICS = {
+        erstgespraech: "Erstgespräch",
+        verwaltung: "Verwaltung: laufende Betreuung",
+        projekt: "Verwaltung: einzelnes Projekt",
+        dokumente: "Dokumente & Archiv",
+        testordner: "Testordner",
+        daten: "Daten & Inventar",
+        software: "Software & KI"
+    };
+    var serviceSelect = form.querySelector('select[name="service"]');
+    if (serviceSelect) {
+        try {
+            var topic = TOPICS[new URLSearchParams(location.search).get("anliegen") || ""];
+            if (topic) serviceSelect.value = topic;
+        } catch (e) {}
+    }
+
     function valid(email) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email); }
 
     function trackLead() {
@@ -30,7 +48,7 @@
         var to = window.DOCSCAN_CONTACT_TO || "schanen.sebastien@outlook.de";
         var subject = encodeURIComponent("Anfrage über schanensebastien.com · " + data.name);
         var body = encodeURIComponent(
-            data.message + "\n\n·\nName: " + data.name +
+            data.message + "\n\n·\n" + (data.service ? "Anliegen: " + data.service + "\n" : "") + "Name: " + data.name +
             "\nE-Mail: " + data.email +
             (data.phone ? "\nTelefon: " + data.phone : "")
         );
@@ -48,7 +66,8 @@
             name:    (form.name && form.name.value || "").trim(),
             email:   (form.email && form.email.value || "").trim(),
             phone:   (form.phone && form.phone.value || "").trim(),
-            message: (form.message && form.message.value || "").trim()
+            message: (form.message && form.message.value || "").trim(),
+            service: (form.service && form.service.value || "").trim()
         };
         var consentBox = form.querySelector("#contact-consent");
 
@@ -66,7 +85,7 @@
                 var resp = await fetch(contactUrl, {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
-                    body: JSON.stringify({ name: data.name, email: data.email, phone: data.phone, message: data.message }),
+                    body: JSON.stringify({ name: data.name, email: data.email, phone: data.phone, service: data.service, message: data.message }),
                     mode: "cors",
                     credentials: "omit"
                 });
@@ -97,6 +116,7 @@
             var when = new Date().toLocaleString("de-DE");
             var textBody =
                 "Neue Anfrage über schanensebastien.com\n\n" +
+                (data.service ? "Anliegen: " + data.service + "\n" : "") +
                 "Name: " + data.name + "\n" +
                 "E-Mail: " + data.email + "\n" +
                 (data.phone ? "Telefon: " + data.phone + "\n" : "") +
@@ -104,7 +124,8 @@
                 "Nachricht:\n" + data.message + "\n";
             var htmlBody =
                 "<h2>Neue Anfrage über schanensebastien.com</h2>" +
-                "<p><strong>Name:</strong> " + escapeHtml(data.name) + "<br>" +
+                "<p>" + (data.service ? "<strong>Anliegen:</strong> " + escapeHtml(data.service) + "<br>" : "") +
+                "<strong>Name:</strong> " + escapeHtml(data.name) + "<br>" +
                 "<strong>E-Mail:</strong> " + escapeHtml(data.email) + "<br>" +
                 (data.phone ? "<strong>Telefon:</strong> " + escapeHtml(data.phone) + "<br>" : "") +
                 "<strong>Zeit:</strong> " + escapeHtml(when) + "</p>" +
@@ -113,7 +134,7 @@
             /* 1) Keep a record of the request. */
             await window.DocScanFirebase.addDocument(
                 window.DOCSCAN_MESSAGES_COLLECTION || "contact_messages",
-                { name: data.name, email: data.email, phone: data.phone, message: data.message,
+                { name: data.name, email: data.email, phone: data.phone, service: data.service, message: data.message,
                   page: location.href, userAgent: navigator.userAgent }
             );
 
