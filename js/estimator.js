@@ -754,9 +754,7 @@
         if (!nextButton) return;
         var ready = question.type === "postcode" ? postcodeValid() : isAnswered(question);
         nextButton.disabled = !ready;
-        var list = applicable();
-        var last = list[list.length - 1];
-        nextButton.textContent = last && last.id === question.id ? "Kostenschätzung anzeigen" : "Weiter";
+        nextButton.textContent = "Weiter";
     }
 
     function renderQuestion() {
@@ -826,7 +824,7 @@
 
         if (isLast) {
             track("estimator_completed", funnelParams(), "EstimatorCompleted", funnelParams());
-            showResult();
+            showEmailGate();
         } else {
             state.currentStep = applicable()[index + 1].id;
             renderQuestion();
@@ -922,7 +920,14 @@
         if (heading) heading.focus();
         store();
 
-        post(ENDPOINTS.estimate, basePayload()).then(function (response) {
+        /* The server only releases the price together with the address. */
+        var payload = basePayload();
+        payload.contact = {
+            email: String(state.contact.email || "").trim(),
+            consent: !!state.contact.consent
+        };
+
+        post(ENDPOINTS.estimate, payload).then(function (response) {
             if (!response || response.ok !== true) throw new Error("bad_response");
             state.estimate = {
                 estimatedNetPrice: response.estimatedNetPrice,
@@ -940,14 +945,16 @@
     }
 
     /* ---------------------------------------------------------
-       Progressive contact flow after the estimate
+       Contact flow
+       The e-mail step comes before the estimate, the remaining
+       steps only follow if the visitor asks for a quote or a call.
        --------------------------------------------------------- */
 
     var CONTACT_FLOW = [
         {
             id: "email",
-            title: "Wie können wir Sie erreichen?",
-            hint: "An diese Adresse melde ich mich persönlich.",
+            title: "Ihre E-Mail-Adresse für die Kostenschätzung",
+            hint: "Danach sehen Sie Ihre Schätzung direkt hier. Ich nutze die Adresse nur für Rückfragen zu Ihrem Vorhaben, nicht für einen Newsletter.",
             field: "email",
             inputType: "email",
             autocomplete: "email",
@@ -1036,7 +1043,9 @@
             return;
         }
         state.contact.callback = !!withCallback;
-        if (state.contactStep > 3) state.contactStep = 0;
+        if (state.contactStep < 1 || state.contactStep > 3) state.contactStep = 1;
+        /* Tabs opened before the e-mail step existed have no address yet. */
+        if (validateContactStep(CONTACT_FLOW[0])) state.contactStep = 0;
         track(withCallback ? "callback_requested" : "contact_flow_started", contactParams(),
               withCallback ? "CallbackRequested" : "ContactFlowStarted", {
                   callback: withCallback ? "ja" : "nein"
@@ -1044,8 +1053,24 @@
         renderContactStep();
     }
 
+    function showEmailGate() {
+        state.contactStep = 0;
+        track("estimator_email_step_view", funnelParams(), "EstimatorEmailStepView", {});
+        renderContactStep();
+    }
+
+    function isEmailGate() {
+        return currentContactStep().id === "email";
+    }
+
     function contactProgressLabel() {
-        return "Angaben " + (state.contactStep + 1) + " von " + CONTACT_FLOW.length;
+        if (isEmailGate()) return "Letzter Schritt";
+        return "Angaben " + state.contactStep + " von " + (CONTACT_FLOW.length - 1);
+    }
+
+    function contactProgressPercent() {
+        if (isEmailGate()) return 95;
+        return 75 + ((state.contactStep - 1) / (CONTACT_FLOW.length - 1)) * 25;
     }
 
     function renderContactStep() {
@@ -1070,7 +1095,10 @@
         input.autocomplete = step.autocomplete;
         input.setAttribute("aria-labelledby", "est-contact-title");
         input.value = state.contact[step.field] || "";
-        if (step.inputType === "email") input.inputMode = "email";
+        if (step.inputType === "email") {
+            input.inputMode = "email";
+            input.placeholder = "name@firma.de";
+        }
         if (step.inputType === "tel") input.inputMode = "tel";
 
         var error = element("p", "est-error");
@@ -1109,7 +1137,7 @@
                 updateContactNext();
             });
             var consentText = element("span");
-            consentText.innerHTML = "Ich bin damit einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verarbeitet werden. Details in der <a href=\"datenschutz.html\">Datenschutzerklärung</a>.";
+            consentText.innerHTML = "Ich bin damit einverstanden, dass meine Angaben für die Kostenschätzung und Rückfragen dazu verarbeitet werden. Details in der <a href=\"datenschutz.html\">Datenschutzerklärung</a>.";
             consent.appendChild(box);
             consent.appendChild(consentText);
             block.appendChild(consent);
@@ -1137,8 +1165,8 @@
         fail.setAttribute("data-contact-fail", "");
         fail.hidden = true;
         fail.innerHTML =
-            "<h3>Die Anfrage konnte gerade nicht übermittelt werden.</h3>" +
-            "<p>Ihre Angaben bleiben erhalten. Sie können es erneut versuchen oder mich direkt erreichen.</p>";
+            "<h3>Ihre Angaben konnten gerade nicht übermittelt werden.</h3>" +
+            "<p>Es geht nichts verloren. Sie können es erneut versuchen oder mich direkt erreichen.</p>";
         var failActions = element("div", "est-contact-actions");
         var retry = element("button", "btn btn-primary", "Erneut versuchen");
         retry.type = "button";
@@ -1166,7 +1194,7 @@
         container.appendChild(block);
 
         setView("contact");
-        setProgress(75 + (state.contactStep / CONTACT_FLOW.length) * 25, contactProgressLabel());
+        setProgress(contactProgressPercent(), contactProgressLabel());
         updateContactNext();
         title.focus();
         setTimeout(function () { input.focus(); }, 80);
@@ -1198,7 +1226,8 @@
         if (step.id === "person") ready = value.length >= 2;
         if (step.id === "phone" && phoneRequired()) ready = value.replace(/\D/g, "").length >= 6;
         nextButton.disabled = !ready;
-        nextButton.textContent = step.isFinal ? "Anfrage senden" : "Weiter";
+        nextButton.textContent = isEmailGate() ? "Kostenschätzung anzeigen"
+            : step.isFinal ? "Anfrage senden" : "Weiter";
         if (skipButton) {
             var canSkip = !step.required && !(step.id === "phone" && phoneRequired()) && !!step.skipLabel;
             skipButton.hidden = !canSkip;
@@ -1208,7 +1237,14 @@
 
     function goBackContact() {
         track("contact_step_back", contactParams());
-        if (state.contactStep <= 0) {
+        if (isEmailGate()) {
+            var list = applicable();
+            state.currentStep = list[list.length - 1].id;
+            renderQuestion();
+            return;
+        }
+        if (state.contactStep === 1) {
+            if (!state.estimate) showFallback();
             setView("result");
             setProgress(100, "Kostenschätzung");
             store();
@@ -1357,6 +1393,9 @@
             trackContactStep(step, skipped);
             if (step.isFinal) {
                 finishContact();
+            } else if (step.id === "email") {
+                state.contactStep = 1;
+                showResult();
             } else {
                 state.contactStep += 1;
                 renderContactStep();
@@ -1366,7 +1405,7 @@
         }).then(function () {
             contactBusy = false;
             if (skipButton) skipButton.disabled = false;
-            updateContactNext();
+            if (state.view === "contact") updateContactNext();
         });
     }
 
@@ -1387,7 +1426,9 @@
         state.estimate = null;
         state.completed = false;
         state.currentStep = "";
-        state.contact = emptyContact();
+        /* Keep the address so it is prefilled in a second calculation. */
+        var known = { email: state.contact.email, consent: state.contact.consent };
+        state.contact = Object.assign(emptyContact(), known);
         state.contactStep = 0;
         state.contactSubmitted = false;
         store();
@@ -1449,6 +1490,7 @@
         if (state.contactSubmitted || state.view === "success") {
             showSuccess();
         } else if (state.view === "contact") {
+            if (state.estimate) paintResult(state.estimate);
             renderContactStep();
         } else if (state.view === "result" && state.estimate) {
             setView("result");
