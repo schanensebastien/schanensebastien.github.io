@@ -68,7 +68,7 @@ unminified and only on `kostenschaetzer.html`; `js/roi.js` likewise, only on
 `dokumente-archiv-wuerzburg.html`.
 
 Pages reference the shared files with a version suffix such as
-`css/docscan.min.css?v=20261225`. After a rebuild, raise that date in every
+`css/docscan.min.css?v=20261225b`. After a rebuild, raise that date in every
 HTML file so returning visitors do not keep a cached copy:
 
 ```bash

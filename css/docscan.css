@@ -1736,17 +1736,26 @@ footer .foot-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
     background: #fff;
 }
 .outcome-card .outcome-icon {
-    display: grid; place-items: center;
-    width: auto;
+    display: inline-grid; place-items: center;
+    width: max-content;
     min-width: 38px;
     height: 38px;
-    padding: 0 8px;
+    padding: 0 10px;
     margin-bottom: 22px;
-    border-radius: 50%;
+    border-radius: 999px;
     background: var(--accent-pale);
     color: var(--accent);
     font-weight: 700;
     box-sizing: border-box;
+}
+.outcome-figure {
+    margin: 0 0 10px;
+    color: var(--accent);
+    font-family: var(--serif);
+    font-size: 2.15rem;
+    font-weight: 550;
+    line-height: 1;
+    letter-spacing: -0.02em;
 }
 .outcome-card p { margin: 0; color: var(--ink-soft); }
 
@@ -2927,6 +2936,15 @@ footer .foot-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
     width: 100%;
 }
 .about-hero-grid .hero-photo img { object-position: 64% center; }
+.about-hero-grid .hero-photo-caption {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+}
+.about-hero-grid .hero-photo-caption span {
+    text-align: left;
+    letter-spacing: .04em;
+}
 @media (max-width: 900px) {
     .about-hero-grid { grid-template-columns: 1fr; }
     .about-hero-grid .hero-photo {
@@ -3118,16 +3136,16 @@ footer .foot-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
 }
 
 /* ---------- Four business areas (Dezember 2026) ---------- */
-.home-intro { padding: 86px 0 78px; }
-.home-intro h1 { max-width: 19ch; font-size: clamp(2.3rem, 4.9vw, 3.9rem); }
+.home-intro { padding: 72px 0 68px; }
+.home-intro h1 { max-width: 16ch; font-size: clamp(2.15rem, 4.2vw, 3.35rem); }
+.home-intro .hero-grid { align-items: center; }
 .home-intro-copy { max-width: 62ch; }
 .home-intro-copy p:not(.lead) { color: var(--ink-soft); }
 .home-values {
-    margin: 26px 0 0;
-    color: var(--accent);
-    font-family: var(--serif);
-    font-size: 1.15rem;
-    font-style: italic;
+    margin: 22px 0 0;
+    color: var(--muted);
+    font-size: .92rem;
+    letter-spacing: .04em;
 }
 
 .area-index { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-strong); }
@@ -3237,14 +3255,19 @@ footer .foot-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
 }
 .field select:focus { outline: 2px solid #bfe0d2; outline-offset: 1px; }
 
+@media (max-width: 1100px) {
+    .home-intro .hero-grid { grid-template-columns: 1fr; gap: 36px; }
+    .home-intro h1 { max-width: 18ch; }
+}
 @media (max-width: 900px) {
     .admin-hero-grid, .roi { grid-template-columns: 1fr; }
     .roi-results { position: static; }
     .sector-list, .service-list, .sector-columns, .entry-pair { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
-    .home-intro { padding: 44px 0 50px; }
-    .home-intro h1 { font-size: clamp(2rem, 9vw, 2.5rem); }
+    .home-intro { padding: 40px 0 46px; }
+    .home-intro h1 { max-width: none; font-size: clamp(2rem, 9vw, 2.45rem); }
+    .home-intro .finder-demo { min-height: 0; }
     .area-index a { grid-template-columns: 38px minmax(0, 1fr); gap: 12px; padding: 20px 0; }
     .area-more { display: none; }
     .area-body h3 { font-size: 1.15rem; }
